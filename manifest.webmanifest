@@ -1,0 +1,28 @@
+{
+  "name": "大稻埕歷史變遷 3D 場景",
+  "short_name": "大稻埕 3D",
+  "description": "站在同一個街口，看迪化街走過 1850 到 2026 年的互動 3D 場景。",
+  "lang": "zh-Hant",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b2029",
+  "theme_color": "#10303c",
+  "categories": ["education", "travel"],
+  "icons": [
+    {"src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "screenshots": [
+    {"src": "docs/desktop.jpg", "sizes": "1440x860", "type": "image/jpeg", "form_factor": "wide", "label": "桌面版全景"},
+    {"src": "docs/mobile.jpg", "sizes": "780x1688", "type": "image/jpeg", "form_factor": "narrow", "label": "手機版"}
+  ],
+  "shortcuts": [
+    {"name": "街道漫步", "url": "./?mode=walk", "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "自動導覽", "url": "./?mode=tour", "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "1925 年摩登大稻埕", "url": "./?year=1925", "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192"}]}
+  ]
+}
